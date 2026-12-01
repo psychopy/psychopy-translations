@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PsychoPy 2027.1.0\n"
-"POT-Creation-Date: 2026-11-16 18:01+0000\n"
+"POT-Creation-Date: 2026-12-01 02:19+0000\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Jeremy R. Gray <jrgray@gmail.com>\n"
 "Language-Team: psychopy-dev@google-groups.com\n"
@@ -931,10 +931,6 @@ msgid "Orientation"
 msgstr "Orientação"
 
 #: psychopy/psychopy/experiment/components/aperture/__init__.py
-msgid "Aperture: restrict the drawing of stimuli to a given region"
-msgstr "Abertura: restringe o desenho de estímulos a uma determinada região"
-
-#: psychopy/psychopy/experiment/components/aperture/__init__.py
 msgid "How big is the aperture? (a single number for diameter)"
 msgstr "Qual é o tamanho da abertura? (um único número para o diâmetro)"
 
@@ -962,10 +958,6 @@ msgid "Where is the aperture centred?"
 msgstr "Onde se centra a abertura?"
 
 #: psychopy/psychopy/experiment/components/brush/__init__.py
-msgid "Brush: a drawing tool"
-msgstr "Pincel: uma ferramenta de desenho"
-
-#: psychopy/psychopy/experiment/components/brush/__init__.py
 msgid "Fill color of this brush"
 msgstr "Cor de preenchimento deste pincel"
 
@@ -991,10 +983,6 @@ msgstr "A opacidade da linha"
 #: psychopy/psychopy/experiment/components/brush/__init__.py
 msgid "Press button"
 msgstr "Pressionar botão"
-
-#: psychopy/psychopy/experiment/components/button/__init__.py
-msgid "Button: A clickable textbox"
-msgstr "Botão: uma caixa de texto clicável"
 
 #: psychopy/psychopy/experiment/components/button/__init__.py
 msgid "Click here"
@@ -1151,10 +1139,6 @@ msgstr "Os valores de mouse.time devem ser relativos ao quê?"
 msgid "Time relative to"
 msgstr "Tempo relativo a"
 
-#: psychopy/psychopy/experiment/components/camera/__init__.py
-msgid "Webcam: Record video from a webcam."
-msgstr "Webcam: gravar vídeo de uma webcam."
-
 #: psychopy/psychopy/experiment/components/movie/__init__.py
 msgid "Backend"
 msgstr "Processo interno"
@@ -1193,10 +1177,6 @@ msgstr "Guardar o ficheiro de resultados da webcam?"
 #: psychopy/psychopy/experiment/components/camera/__init__.py
 msgid "Save file?"
 msgstr "Guardar ficheiro?"
-
-#: psychopy/psychopy/experiment/components/code/__init__.py
-msgid "Code: insert python commands into an experiment"
-msgstr "Código: insira comandos python numa experiência"
 
 #: psychopy/psychopy/experiment/components/code/__init__.py
 msgid "Display Python or JS Code"
@@ -1271,10 +1251,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/code/__init__.py
 msgid "Each JS frame"
 msgstr "Cada frame de JS"
-
-#: psychopy/psychopy/experiment/components/dots/__init__.py
-msgid "Dots: Random Dot Kinematogram"
-msgstr "Pontos: Cinematograma de pontos aleatórios"
 
 #: psychopy/psychopy/experiment/components/dots/__init__.py
 msgid ""
@@ -1406,10 +1382,6 @@ msgid "Dot color space"
 msgstr "Cor do espaço do ponto"
 
 #: psychopy/psychopy/experiment/components/eyetracker_record/__init__.py
-msgid "Start and / or Stop recording data from the eye tracker"
-msgstr "Começar e / ou parar de gravar dados do rastreador ocular"
-
-#: psychopy/psychopy/experiment/components/eyetracker_record/__init__.py
 msgid "Should this Component start and / or stop eye tracker recording?"
 msgstr ""
 "Este componente deve iniciar e / ou parar a gravação do rastreador ocular?"
@@ -1417,10 +1389,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/eyetracker_record/__init__.py
 msgid "Record actions"
 msgstr "Gravar ações"
-
-#: psychopy/psychopy/experiment/components/form/__init__.py
-msgid "Form: a Psychopy survey tool"
-msgstr "Formulário: uma ferramenta de inquérito Psychopy"
 
 #: psychopy/psychopy/experiment/components/form/__init__.py
 msgid "The csv filename containing the items for your survey."
@@ -1507,11 +1475,6 @@ msgstr "Cor dos marcadores e da scrollbar"
 #: psychopy/psychopy/experiment/components/slider/__init__.py
 msgid "Marker color"
 msgstr "Cor do marcador"
-
-#: psychopy/psychopy/experiment/components/grating/__init__.py
-msgid "Grating: present cyclic textures, prebuilt or from a file"
-msgstr ""
-"Grating: apresenta texturas cíclicas, pré-construídas ou de um ficheiro"
 
 #: psychopy/psychopy/experiment/components/grating/__init__.py
 msgid ""
@@ -1608,10 +1571,6 @@ msgid "OpenGL blend mode"
 msgstr "Modo de OpenGL blend"
 
 #: psychopy/psychopy/experiment/components/image/__init__.py
-msgid "Image: present images (bmp, jpg, tif...)"
-msgstr "Imagem: apresentar imagens (bmp, jpg, tif...)"
-
-#: psychopy/psychopy/experiment/components/image/__init__.py
 #: psychopy/psychopy/experiment/components/panorama/__init__.py
 msgid "The image to be displayed - a filename, including path"
 msgstr ""
@@ -1650,12 +1609,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/image/__init__.py
 msgid "Flip horizontally"
 msgstr "Inverter horizontalmente"
-
-#: psychopy/psychopy/experiment/components/joyButtons/__init__.py
-msgid "JoyButtons: check and record joystick/gamepad button presses"
-msgstr ""
-"JoyButtons: verificar e guardar quando o botão do joystick/gamepad é "
-"pressionado"
 
 #: psychopy/psychopy/experiment/components/joyButtons/__init__.py
 msgid "A comma-separated list of button numbers, such as 0,1,2,3,4"
@@ -1729,10 +1682,6 @@ msgid "Sync RT with screen"
 msgstr "Sincronizar RT com o ecrã"
 
 #: psychopy/psychopy/experiment/components/joystick/__init__.py
-msgid "Joystick: query joystick position and buttons"
-msgstr "Joystick: consultar a posição e botões do joystick"
-
-#: psychopy/psychopy/experiment/components/joystick/__init__.py
 msgid ""
 "How often should the joystick state (x,y,buttons) be stored? On every video "
 "frame, every click or just at the end of the Routine?"
@@ -1793,10 +1742,6 @@ msgstr ""
 "separados por vírgulas"
 
 #: psychopy/psychopy/experiment/components/keyboard/__init__.py
-msgid "Keyboard: check and record keypresses"
-msgstr "Teclado: verificar e guardar teclas clicadas"
-
-#: psychopy/psychopy/experiment/components/keyboard/__init__.py
 msgid ""
 "A comma-separated list of keys (with quotes), such as "
 "'q','right','space','left'"
@@ -1837,14 +1782,6 @@ msgstr "Descartar anteriores"
 #: psychopy/psychopy/experiment/components/keyboard/__init__.py
 msgid "Sync timing with screen"
 msgstr "Sincronizar tempo com o ecrã"
-
-#: psychopy/psychopy/experiment/components/microphone/__init__.py
-msgid ""
-"Microphone: basic sound capture (fixed onset & duration), okay for spoken "
-"words"
-msgstr ""
-"Microphone: captura de som básica (início e duração fixos), adequado para "
-"palavras faladas"
 
 #: psychopy/psychopy/experiment/components/microphone/__init__.py
 msgid "The duration of the recording in seconds; blank = 0 sec"
@@ -1941,10 +1878,6 @@ msgid "Whisper device"
 msgstr "Dispositivo Whisper"
 
 #: psychopy/psychopy/experiment/components/mouse/__init__.py
-msgid "Mouse: query mouse position and buttons"
-msgstr "Rato: consultar a posição e os botões do rato"
-
-#: psychopy/psychopy/experiment/components/mouse/__init__.py
 msgid ""
 "How often should the mouse state (x,y,buttons) be stored? On every video "
 "frame, every click or just at the end of the Routine?"
@@ -1986,10 +1919,6 @@ msgid ""
 msgstr ""
 "Qual é o objeto 'correto'? Para especificar uma área, lembre-se de que pode "
 "criar um Componente de forma com opacidade 0."
-
-#: psychopy/psychopy/experiment/components/movie/__init__.py
-msgid "Movie: play movie files"
-msgstr "Filme: reproduz ficheiros de vídeo"
 
 #: psychopy/psychopy/experiment/components/movie/__init__.py
 #: psychopy/psychopy/experiment/components/sound/__init__.py
@@ -2047,14 +1976,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/sound/__init__.py
 msgid "Stop with Routine?"
 msgstr "Parar com a Routine?"
-
-#: psychopy/psychopy/experiment/components/panorama/__init__.py
-msgid ""
-"Panorama: Present a panoramic image (such as from a phone camera in Panorama"
-" mode) on screen."
-msgstr ""
-"Panorama: apresentar uma imagem panorâmica (como a da câmera de um telefone "
-"no modo Panorâmico) no ecrã."
 
 #: psychopy/psychopy/experiment/components/panorama/__init__.py
 msgid "How to control looking around the panorama scene"
@@ -2178,10 +2099,6 @@ msgid "Zoom sensitivity"
 msgstr "Sensibilidade do zoom"
 
 #: psychopy/psychopy/experiment/components/parallelOut/__init__.py
-msgid "Parallel out: send signals from the parallel port"
-msgstr "Saída paralela: enviar sinais da porta paralela"
-
-#: psychopy/psychopy/experiment/components/parallelOut/__init__.py
 msgid "Port address"
 msgstr "Endereço da porta"
 
@@ -2212,11 +2129,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/parallelOut/__init__.py
 msgid "Sync to screen"
 msgstr "Sincronizar com o ecrã"
-
-#: psychopy/psychopy/experiment/components/polygon/__init__.py
-msgid "Polygon: any regular polygon (line, triangle, square...circle)"
-msgstr ""
-"Polígono: qualquer polígono regular (linha, triângulo, quadrado...círculo)"
 
 #: psychopy/psychopy/experiment/components/polygon/__init__.py
 msgid "How many vertices in your regular polygon?"
@@ -2270,12 +2182,6 @@ msgstr ""
 " mas para polígonos de ordem superior representam-se por [w,h] da elipse onde o polígono está!! "
 
 #: psychopy/psychopy/experiment/components/progress/__init__.py
-msgid "Progress: Present a progress bar, with values ranging from 0 to 1."
-msgstr ""
-"Progresso: Apresenta uma barra de progresso, com valores que variam de 0 a "
-"1."
-
-#: psychopy/psychopy/experiment/components/progress/__init__.py
 msgid "Bar color"
 msgstr "Cor da barra"
 
@@ -2302,7 +2208,7 @@ msgstr ""
 "Valor entre 0 (não iniciado) e 1 (concluído) para definir a barra de "
 "progresso."
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/ProgressDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/ProgressDlg.svelte
 #: psychopy/psychopy/experiment/components/progress/__init__.py
 msgid "Progress"
 msgstr "Progresso"
@@ -2330,14 +2236,6 @@ msgstr "guardar a história de (seleção, tempo)"
 #: psychopy/psychopy/experiment/components/slider/__init__.py
 msgid "Store history"
 msgstr "Guardar história"
-
-#: psychopy/psychopy/experiment/components/resourceManager/__init__.py
-msgid ""
-"Pre-load some resources into memory so that components using them can start "
-"without having to load first"
-msgstr ""
-"Pré-carregar alguns recursos na memória para que os componentes que os "
-"utilizam possam iniciar sem precisar de carregar primeiro"
 
 #: psychopy/psychopy/experiment/components/resourceManager/__init__.py
 msgid "Resources to download/check"
@@ -2379,13 +2277,6 @@ msgstr "Forçar o fim da Routine"
 #: psychopy/psychopy/experiment/components/resourceManager/__init__.py
 msgid "Check"
 msgstr "Verificar"
-
-#: psychopy/psychopy/experiment/components/roi/__init__.py
-msgid ""
-"Region Of Interest: Define a region of interest for use with eyetrackers"
-msgstr ""
-"Região de interesse: defina uma região de interesse para usar com "
-"rastreadores oculares"
 
 #: psychopy/psychopy/experiment/components/roi/__init__.py
 msgid "Under what condition should this ROI end the Routine?"
@@ -2432,10 +2323,6 @@ msgstr "Os valores da roi.time devem ser relativos a quê?"
 #: psychopy/psychopy/experiment/components/roi/__init__.py
 msgid "Time relative to..."
 msgstr "Tempo relativo a..."
-
-#: psychopy/psychopy/experiment/components/routineSettings/__init__.py
-msgid "Settings for this Routine."
-msgstr "Configurações para esta routine."
 
 #: psychopy/psychopy/experiment/components/routineSettings/__init__.py
 #: psychopy/psychopy/experiment/routines/_base.py
@@ -2548,10 +2435,6 @@ msgid ""
 msgstr ""
 "Guardar os tempos início e fim desta Routine (de acordo com o relógio "
 "global) no ficheiro de dados."
-
-#: psychopy/psychopy/experiment/components/serialOut/__init__.py
-msgid "Serial out: send signals from a serial port"
-msgstr "Serial out: envia sinais de uma serial port"
 
 #: psychopy/psychopy/experiment/components/serialOut/__init__.py
 msgid ""
@@ -2965,10 +2848,6 @@ msgid "Could not interpret value as dict: {}"
 msgstr "Não foi possível interpretar o valor como ditado: {}"
 
 #: psychopy/psychopy/experiment/components/slider/__init__.py
-msgid "Slider: A simple, flexible object for getting ratings"
-msgstr "Slider: um objeto simples e flexível para obter avaliações"
-
-#: psychopy/psychopy/experiment/components/slider/__init__.py
 msgid "Tick positions (numerical) on the scale, separated by commas"
 msgstr "Marcar posições (numéricas) na escala, separadas por vírgulas"
 
@@ -3088,10 +2967,6 @@ msgid "Store the time taken to make the choice (in seconds)"
 msgstr "Guardar o tempo necessário para fazer a escolha (em segundos)"
 
 #: psychopy/psychopy/experiment/components/sound/__init__.py
-msgid "Sound: play recorded files or generated sounds"
-msgstr "Som: reproduzir ficheiros gravados ou sons gerados"
-
-#: psychopy/psychopy/experiment/components/sound/__init__.py
 msgid ""
 "A sound can be a note name (e.g. A or Bf), a number to specify Hz (e.g. 440)"
 " or a filename"
@@ -3133,13 +3008,6 @@ msgid "Hamming window"
 msgstr "Janela Hamming"
 
 #: psychopy/psychopy/experiment/components/static/__init__.py
-msgid ""
-"Static: Static screen period (e.g. an ISI). Useful for pre-loading stimuli."
-msgstr ""
-"Estático: período de ecrã estático (exemplo, um ISI). Útil para pré-carregar"
-" estímulos."
-
-#: psychopy/psychopy/experiment/components/static/__init__.py
 msgid "Custom code to be run during the static period (after updates)"
 msgstr ""
 "Código personalizado a ser executado durante o período estático (após "
@@ -3148,10 +3016,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/static/__init__.py
 msgid "Custom code"
 msgstr "Personalizar código"
-
-#: psychopy/psychopy/experiment/components/text/__init__.py
-msgid "Text: present text stimuli"
-msgstr "Texto: apresentar estímulos de texto"
 
 #: psychopy/psychopy/experiment/components/text/__init__.py
 msgid ""
@@ -3200,10 +3064,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/components/textbox/__init__.py
 msgid "Language style"
 msgstr "Estilo de linguagem"
-
-#: psychopy/psychopy/experiment/components/textbox/__init__.py
-msgid "Textbox: present text stimuli but cooler"
-msgstr "Caixa de texto: apresentar estímulos de texto, mas mais fixes"
 
 #: psychopy-studio/src/lib/ui/code/CodeInput.svelte
 #: psychopy/psychopy/experiment/components/textbox/__init__.py
@@ -3290,10 +3150,6 @@ msgid ""
 "installed & activated."
 msgstr ""
 "Unknown: um componente que vem de um plugin que não instalou e ativou."
-
-#: psychopy/psychopy/experiment/components/variable/__init__.py
-msgid "Variable: create a new variable"
-msgstr "Variável: criar uma nova variável"
 
 #: psychopy/psychopy/experiment/components/variable/__init__.py
 msgid "The start value. A variable can be set to any value."
@@ -3563,10 +3419,6 @@ msgid "Disable this Routine"
 msgstr "Desativar esta Routine"
 
 #: psychopy/psychopy/experiment/routines/eyetracker_calibrate/__init__.py
-msgid "Calibration routine for eyetrackers"
-msgstr "Routine de calibração para rastreadores oculares"
-
-#: psychopy/psychopy/experiment/routines/eyetracker_calibrate/__init__.py
 #: psychopy/psychopy/experiment/routines/eyetracker_validate/__init__.py
 msgid "Target layout"
 msgstr "Layout do alvo"
@@ -3740,10 +3592,6 @@ msgid "Target delay"
 msgstr "Atraso do alvo"
 
 #: psychopy/psychopy/experiment/routines/eyetracker_validate/__init__.py
-msgid "Validation routine for eyetrackers"
-msgstr "Routine de validação para rastreadores oculares"
-
-#: psychopy/psychopy/experiment/routines/eyetracker_validate/__init__.py
 msgid "List of positions (x, y) at which the target can appear"
 msgstr "Lista de posições (x, y) nas quais o alvo pode aparecer"
 
@@ -3778,10 +3626,6 @@ msgstr "Mostrar um ecrã com os resultados após a conclusão?"
 #: psychopy/psychopy/experiment/routines/eyetracker_validate/__init__.py
 msgid "Show results screen"
 msgstr "Mostrar ecrã de resultados"
-
-#: psychopy/psychopy/experiment/routines/pavlovia_survey/__init__.py
-msgid "Run a SurveyJS survey in Pavlovia"
-msgstr "Executar um questionário SurveyJS em Pavlovia"
 
 #: psychopy/psychopy/experiment/routines/pavlovia_survey/__init__.py
 msgid "Survey id"
@@ -5384,10 +5228,6 @@ msgid ""
 msgstr ""
 
 #: psychopy/psychopy/experiment/components/buttonBox/__init__.py
-msgid "Button Box: Get input from a button box"
-msgstr ""
-
-#: psychopy/psychopy/experiment/components/buttonBox/__init__.py
 #: psychopy/psychopy/experiment/components/soundsensor/__init__.py
 msgid "Press"
 msgstr ""
@@ -5654,10 +5494,6 @@ msgid ""
 msgstr ""
 
 #: psychopy/psychopy/experiment/components/soundsensor/__init__.py
-msgid "Voice Key: Get input from a microphone as simple true/false values"
-msgstr ""
-
-#: psychopy/psychopy/experiment/components/soundsensor/__init__.py
 msgid ""
 "When should the response be registered? When the sound starts, or when it "
 "stops?"
@@ -5716,12 +5552,6 @@ msgid ""
 " on close."
 msgstr ""
 
-#: psychopy/psychopy/experiment/routines/audioValidator/__init__.py
-msgid ""
-"Use a sound sensor to confirm that audio stimuli are presented when they "
-"should be."
-msgstr ""
-
 #: psychopy/psychopy/experiment/routines/visualValidator/__init__.py
 msgid "Threshold"
 msgstr ""
@@ -5739,12 +5569,6 @@ msgstr ""
 
 #: psychopy/psychopy/experiment/routines/counterbalance/__init__.py
 msgid "Counter-balance"
-msgstr ""
-
-#: psychopy/psychopy/experiment/routines/counterbalance/__init__.py
-msgid ""
-"Counterbalance Routine: use the Shelf to choose a value taking into account "
-"previous runs of this experiment."
 msgstr ""
 
 #: psychopy/psychopy/experiment/routines/counterbalance/__init__.py
@@ -5853,12 +5677,6 @@ msgstr ""
 #: psychopy/psychopy/experiment/routines/eyetracker_calibrate/__init__.py
 msgid ""
 "Give the name of any visual Component to use it as a calibration target."
-msgstr ""
-
-#: psychopy/psychopy/experiment/routines/visualValidator/__init__.py
-msgid ""
-"Use a light sensor to confirm that visual stimuli are presented when they "
-"should be."
 msgstr ""
 
 #: psychopy/psychopy/experiment/routines/visualValidator/__init__.py
@@ -6633,19 +6451,19 @@ msgstr ""
 msgid "Screen number to run calibration on"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/Dialog.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/Dialog.svelte
 msgid "Plugins & packages"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/packages/PackageItem.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackageItem.svelte
 msgid "Getting package details..."
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/packages/PackageItem.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackageItem.svelte
 msgid "Failed to load details for "
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/packages/PackagesPanel.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackagesPanel.svelte
 msgid "Searching PyPi..."
 msgstr ""
 
@@ -6683,11 +6501,11 @@ msgstr ""
 msgid "Open font manager"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/KeyPressCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "No binding set"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/KeyPressCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 #, python-brace-format
 msgid "Keybinding '{1}' for {2} is already in use by '{3}'"
 msgstr ""
@@ -6704,38 +6522,23 @@ msgstr ""
 msgid "Click to set"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/NameCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "Must have a name"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/NameCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "Names cannot include spaces"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/NameCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "Name cannot be a protected keyword"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/NameCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "Name already in use"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
-msgid "Browse your projects on Pavlovia"
-msgstr ""
-
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
-msgid "Pavlovia surveys"
-msgstr ""
-
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
-msgid ""
-"Below are all of the surveys linked to your Pavlovia account - select the "
-"one you want and press OK to add its ID. You can view and manage your "
-"Pavlovia surveys "
-msgstr ""
-
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
+#: psychopy-studio/src/lib/pavlovia/surveys/ChooseSurvey.svelte
 msgid "Loading surveys..."
 msgstr ""
 
@@ -7265,12 +7068,8 @@ msgid "Close"
 msgstr "Fechar"
 
 #: psychopy-app/src/psychopy_app/plugin_manager/plugins.py
-#: psychopy-studio/src/lib/dialogs/pluginManager/VersionCtrl.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/VersionCtrl.svelte
 msgid "Update"
-msgstr ""
-
-#: psychopy/psychopy/experiment/components/eyetracker_marker/__init__.py
-msgid "Add a text marker in the hdf5 file"
 msgstr ""
 
 #: psychopy/psychopy/experiment/components/eyetracker_marker/__init__.py
@@ -7351,23 +7150,23 @@ msgstr ""
 msgid "Add a new monitor configuration"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/DeviceCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid "No relevant devices added, use device manager to add devices."
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/DeviceCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 #, python-brace-format
 msgid "No {} devices added, use device manager to add {} devices.\n"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/DeviceCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid ""
 "No relevant devices added, use device manager to add devices.\n"
 "\n"
 "Relevant devices are: "
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/DictCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 #, python-brace-format
 msgid "Duplicate field name: {}"
 msgstr ""
@@ -7382,7 +7181,7 @@ msgstr ""
 msgid "Starting value of {key} in {param}"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/ValidatorCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 msgid ""
 "No validators added, add one via the Validation section of the Components "
 "panel."
@@ -10517,12 +10316,12 @@ msgid "Plugins & Packages"
 msgstr "Plugins & Pacotes"
 
 #: psychopy-app/src/psychopy_app/plugin_manager/dialog.py
-#: psychopy-studio/src/lib/dialogs/pluginManager/Dialog.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/Dialog.svelte
 msgid "Plugins"
 msgstr "Plugins"
 
 #: psychopy-app/src/psychopy_app/plugin_manager/dialog.py
-#: psychopy-studio/src/lib/dialogs/pluginManager/Dialog.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/Dialog.svelte
 msgid "Packages"
 msgstr "Pacotes"
 
@@ -11951,7 +11750,7 @@ msgstr ""
 msgid "Comments are a love note to future you. Always comment your code!"
 msgstr ""
 
-#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/ScreenCtrl.svelte
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
 #, python-brace-format
 msgid ""
 "Could only detect {numScreens} screen(s), so will display on screen {target}"
@@ -12206,7 +12005,7 @@ msgstr ""
 msgid "No speaker device found with index or name '{}'"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/packages/PackagesPanel.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackagesPanel.svelte
 msgid "Not installed"
 msgstr ""
 
@@ -12276,11 +12075,11 @@ msgstr ""
 msgid "Search demos..."
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/packages/PackagesPanel.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackagesPanel.svelte
 msgid "Search packages..."
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/plugins/PluginsPanel.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/plugins/PluginsPanel.svelte
 msgid "Search plugins..."
 msgstr ""
 
@@ -12430,7 +12229,7 @@ msgstr ""
 msgid "Search projects"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/VenvChooser.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/VenvChooser.svelte
 msgid "(default)"
 msgstr ""
 
@@ -12438,7 +12237,7 @@ msgstr ""
 msgid "+ New calibration"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/PsychoPyBranchDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/PsychoPyBranchDlg.svelte
 msgid "Branch:"
 msgstr ""
 
@@ -12489,11 +12288,11 @@ msgstr ""
 msgid "Find..."
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/PsychoPyBranchDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/PsychoPyBranchDlg.svelte
 msgid "Git repository:"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/PsychoPyBranchDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/PsychoPyBranchDlg.svelte
 msgid "Install PsychoPy from Git"
 msgstr ""
 
@@ -12562,8 +12361,7 @@ msgid ""
 "should we put Python on your machine?"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/Dialog.svelte
-#: psychopy-studio/src/lib/dialogs/pluginManager/PsychoPyBranchDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/PsychoPyBranchDlg.svelte
 msgid "Python environment:"
 msgstr ""
 
@@ -12579,7 +12377,7 @@ msgstr ""
 msgid "Report bug..."
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/VenvChooser.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/VenvChooser.svelte
 msgid "Scanning Python environments..."
 msgstr ""
 
@@ -12605,7 +12403,7 @@ msgstr ""
 msgid "This can use a lot of space on machines with lots of users"
 msgstr ""
 
-#: psychopy-studio/src/lib/dialogs/pluginManager/PsychoPyBranchDlg.svelte
+#: psychopy-studio/src/lib/dialogs/environmentManager/PsychoPyBranchDlg.svelte
 msgid "This will run the following command on OK:"
 msgstr ""
 
@@ -12630,6 +12428,454 @@ msgstr ""
 #, python-brace-format
 msgid "{} conditions, with {} parameters"
 msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/environments/EnvironmentsPanel.svelte
+msgid "(app)"
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/code/CodeInput.svelte
+msgid "..."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/eyetracker_marker/__init__.py
+msgid "Add a text marker in an eyetracker's hdf5 output file"
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/counterbalance/__init__.py
+msgid ""
+"Choose a value (e.g. group number), taking into account previous runs of "
+"this experiment"
+msgstr ""
+
+#: psychopy-studio/src/lib/pavlovia/demos/BrowseDemos.svelte
+msgid "Click on a demo to get started"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/deviceManager/Dialog.svelte
+msgid ""
+"Click on a device to configure it, or click 'Add device' to setup a new "
+"device"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/packages/PackagesPanel.svelte
+msgid "Click on a package to get started"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/plugins/PluginsPanel.svelte
+msgid "Click on a plugin to get started"
+msgstr ""
+
+#: psychopy-studio/src/lib/pavlovia/search/SearchProjects.svelte
+msgid "Click on a project to get started"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/soundsensor/__init__.py
+msgid "Collect audio responses as simple on/off values"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/joyButtons/__init__.py
+msgid "Collect button presses from a game controller"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/joystick/__init__.py
+msgid "Collect joystick movements from a game controller"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/keyboard/__init__.py
+msgid "Collect key presses from the keyboard"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/mouse/__init__.py
+msgid "Collect movements and clicks from the mouse / touch input"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/buttonBox/__init__.py
+msgid "Collect responses from a button box"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/slider/__init__.py
+msgid "Collect responses from an onscreen scale"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/movie/__init__.py
+msgid ""
+"Decode the movie on the graphics card's video decoder rather than the CPU, "
+"where there is one that can, leaving the CPU free for the experiment. "
+"Worthwhile for high resolution (e.g. 4K) movies, or on computers with few "
+"CPU cores. Otherwise the movie is decoded on the CPU as usual."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/roi/__init__.py
+msgid "Define a region of interest for use with eyetrackers"
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
+#, python-brace-format
+msgid "Did not match allowed filetypes: {}"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/environments/EnvironmentsPanel.svelte
+msgid "Environments"
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
+msgid ""
+"Experiment is not yet saved, so paths will be absolute and may not be found "
+"when the experiment is run elsewhere (e.g. online)."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/movie/__init__.py
+msgid "Extract audio track"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/environments/EnvironmentsPanel.svelte
+msgid "Failed to get PsychoPy versions."
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
+#, python-brace-format
+msgid ""
+"File {} is outside of the experiment folder, so may not be found when the "
+"experiment is run elsewhere (e.g. online)."
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/pavlovia_survey/__init__.py
+msgid "Gather responses via a Pavlovia Survey"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/form/__init__.py
+msgid "Gather simple form responses"
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
+msgid "Getting survey name..."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/movie/__init__.py
+msgid "Hardware decoding"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/aperture/__init__.py
+msgid "Hide stimuli outside of a given area"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/settings/__init__.py
+msgid ""
+"How should pixels whose color is outside the range the screen can display be"
+" shown? 'noise' shows them as red (too high) or blue (too low) noise, so "
+"that it's obvious when stimuli can't be displayed as specified, 'clip' shows"
+" them as the nearest color which can be displayed. Not used online."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/progress/__init__.py
+msgid "Indicate progress with a bar"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/brush/__init__.py
+msgid "Let the participant draw on the window with their mouse"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/resourceManager/__init__.py
+msgid "Load some resources in advance of them being needed"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/movie/__init__.py
+msgid ""
+"Load the movie's whole audio track into memory when the movie loads, rather "
+"than reading it from the movie file a little at a time as the movie plays. "
+"Takes longer to load and more memory for long movies, but leaves less to do "
+"while the movie plays."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/settings/__init__.py
+msgid "Out of gamut colors"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/movie/__init__.py
+msgid "Play a movie file"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/sound/__init__.py
+msgid "Play audio from a file, data array or musical note"
+msgstr ""
+
+#: psychopy-studio/src/lib/dialogs/environmentManager/environments/EnvironmentsPanel.svelte
+msgid ""
+"PsychoPy Studio creates a separate Python environment for each version of "
+"PsychoPy you run an experiment in (e.g. via the 'Use version' param). Each "
+"has their own plugins and packages installed."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/microphone/__init__.py
+msgid "Record audio from a microphone"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/camera/__init__.py
+msgid "Record video from a webcam"
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/eyetracker_validate/__init__.py
+msgid "Run a Routine to validate an eyetracker's calibration"
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/eyetracker_calibrate/__init__.py
+msgid "Run a Routine which calibrates an eyetracker"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/code/__init__.py
+msgid "Run custom code (Python and/or JavaScript)"
+msgstr ""
+
+#: psychopy-studio/src/lib/pavlovia/surveys/ChooseSurvey.svelte
+msgid "Search surveys..."
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/SurveyCtrl.svelte
+msgid "Search your surveys on Pavlovia"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/parallelOut/__init__.py
+msgid "Send signals to a parallel port"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/serialOut/__init__.py
+msgid "Send signals to a serial port"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/routineSettings/__init__.py
+msgid "Settings for this Routine"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/dots/__init__.py
+msgid "Show a Random Dot Kinematogram"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/button/__init__.py
+msgid "Show a clickable textbox"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/panorama/__init__.py
+msgid "Show a panoramic image with tools for moving around it"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/polygon/__init__.py
+msgid "Show a shape or line"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/image/__init__.py
+msgid "Show an image"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/grating/__init__.py
+msgid "Show cyclic textures"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/text/__init__.py
+msgid "Show text at a given point"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/textbox/__init__.py
+msgid "Show text inside a bounding box and collect typed responses"
+msgstr ""
+
+#: psychopy-studio/src/lib/ui/paramCtrls/ctrls/validators.svelte.js
+msgid ""
+"Some files (highlighted) are outside of the experiment folder, so may not be"
+" found when the experiment is run elsewhere (e.g. online)."
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/eyetracker_record/__init__.py
+msgid "Start and/or stop recording data from an eyetracker"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/static/__init__.py
+msgid ""
+"Stop the screen from refreshing for a period (e.g. during an ISI), useful "
+"for pre-loading stimuli"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/variable/__init__.py
+msgid "Store a value in a variable (for coding)"
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/visualValidator/__init__.py
+msgid ""
+"Use a light sensor to confirm that visual stimuli are presented when they "
+"should be"
+msgstr ""
+
+#: psychopy/psychopy/experiment/routines/audioValidator/__init__.py
+msgid ""
+"Use a sound sensor to confirm that audio stimuli are presented when they "
+"should be"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/settings/__init__.py
+msgid "clip"
+msgstr ""
+
+#: psychopy/psychopy/experiment/components/settings/__init__.py
+msgid "noise"
+msgstr ""
+
+#~ msgid "Aperture: restrict the drawing of stimuli to a given region"
+#~ msgstr "Abertura: restringe o desenho de estímulos a uma determinada região"
+
+#~ msgid "Brush: a drawing tool"
+#~ msgstr "Pincel: uma ferramenta de desenho"
+
+#~ msgid "Button: A clickable textbox"
+#~ msgstr "Botão: uma caixa de texto clicável"
+
+#~ msgid "Webcam: Record video from a webcam."
+#~ msgstr "Webcam: gravar vídeo de uma webcam."
+
+#~ msgid "Code: insert python commands into an experiment"
+#~ msgstr "Código: insira comandos python numa experiência"
+
+#~ msgid "Dots: Random Dot Kinematogram"
+#~ msgstr "Pontos: Cinematograma de pontos aleatórios"
+
+#~ msgid "Start and / or Stop recording data from the eye tracker"
+#~ msgstr "Começar e / ou parar de gravar dados do rastreador ocular"
+
+#~ msgid "Form: a Psychopy survey tool"
+#~ msgstr "Formulário: uma ferramenta de inquérito Psychopy"
+
+#~ msgid "Grating: present cyclic textures, prebuilt or from a file"
+#~ msgstr ""
+#~ "Grating: apresenta texturas cíclicas, pré-construídas ou de um ficheiro"
+
+#~ msgid "Image: present images (bmp, jpg, tif...)"
+#~ msgstr "Imagem: apresentar imagens (bmp, jpg, tif...)"
+
+#~ msgid "JoyButtons: check and record joystick/gamepad button presses"
+#~ msgstr ""
+#~ "JoyButtons: verificar e guardar quando o botão do joystick/gamepad é "
+#~ "pressionado"
+
+#~ msgid "Joystick: query joystick position and buttons"
+#~ msgstr "Joystick: consultar a posição e botões do joystick"
+
+#~ msgid "Keyboard: check and record keypresses"
+#~ msgstr "Teclado: verificar e guardar teclas clicadas"
+
+#~ msgid ""
+#~ "Microphone: basic sound capture (fixed onset & duration), okay for spoken "
+#~ "words"
+#~ msgstr ""
+#~ "Microphone: captura de som básica (início e duração fixos), adequado para "
+#~ "palavras faladas"
+
+#~ msgid "Mouse: query mouse position and buttons"
+#~ msgstr "Rato: consultar a posição e os botões do rato"
+
+#~ msgid "Movie: play movie files"
+#~ msgstr "Filme: reproduz ficheiros de vídeo"
+
+#~ msgid ""
+#~ "Panorama: Present a panoramic image (such as from a phone camera in Panorama"
+#~ " mode) on screen."
+#~ msgstr ""
+#~ "Panorama: apresentar uma imagem panorâmica (como a da câmera de um telefone "
+#~ "no modo Panorâmico) no ecrã."
+
+#~ msgid "Parallel out: send signals from the parallel port"
+#~ msgstr "Saída paralela: enviar sinais da porta paralela"
+
+#~ msgid "Polygon: any regular polygon (line, triangle, square...circle)"
+#~ msgstr ""
+#~ "Polígono: qualquer polígono regular (linha, triângulo, quadrado...círculo)"
+
+#~ msgid "Progress: Present a progress bar, with values ranging from 0 to 1."
+#~ msgstr ""
+#~ "Progresso: Apresenta uma barra de progresso, com valores que variam de 0 a "
+#~ "1."
+
+#~ msgid ""
+#~ "Pre-load some resources into memory so that components using them can start "
+#~ "without having to load first"
+#~ msgstr ""
+#~ "Pré-carregar alguns recursos na memória para que os componentes que os "
+#~ "utilizam possam iniciar sem precisar de carregar primeiro"
+
+#~ msgid ""
+#~ "Region Of Interest: Define a region of interest for use with eyetrackers"
+#~ msgstr ""
+#~ "Região de interesse: defina uma região de interesse para usar com "
+#~ "rastreadores oculares"
+
+#~ msgid "Settings for this Routine."
+#~ msgstr "Configurações para esta routine."
+
+#~ msgid "Serial out: send signals from a serial port"
+#~ msgstr "Serial out: envia sinais de uma serial port"
+
+#~ msgid "Slider: A simple, flexible object for getting ratings"
+#~ msgstr "Slider: um objeto simples e flexível para obter avaliações"
+
+#~ msgid "Sound: play recorded files or generated sounds"
+#~ msgstr "Som: reproduzir ficheiros gravados ou sons gerados"
+
+#~ msgid ""
+#~ "Static: Static screen period (e.g. an ISI). Useful for pre-loading stimuli."
+#~ msgstr ""
+#~ "Estático: período de ecrã estático (exemplo, um ISI). Útil para pré-carregar"
+#~ " estímulos."
+
+#~ msgid "Text: present text stimuli"
+#~ msgstr "Texto: apresentar estímulos de texto"
+
+#~ msgid "Textbox: present text stimuli but cooler"
+#~ msgstr "Caixa de texto: apresentar estímulos de texto, mas mais fixes"
+
+#~ msgid "Variable: create a new variable"
+#~ msgstr "Variável: criar uma nova variável"
+
+#~ msgid "Calibration routine for eyetrackers"
+#~ msgstr "Routine de calibração para rastreadores oculares"
+
+#~ msgid "Validation routine for eyetrackers"
+#~ msgstr "Routine de validação para rastreadores oculares"
+
+#~ msgid "Run a SurveyJS survey in Pavlovia"
+#~ msgstr "Executar um questionário SurveyJS em Pavlovia"
+
+#~ msgid "Button Box: Get input from a button box"
+#~ msgstr ""
+
+#~ msgid "Voice Key: Get input from a microphone as simple true/false values"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use a sound sensor to confirm that audio stimuli are presented when they "
+#~ "should be."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Counterbalance Routine: use the Shelf to choose a value taking into account "
+#~ "previous runs of this experiment."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use a light sensor to confirm that visual stimuli are presented when they "
+#~ "should be."
+#~ msgstr ""
+
+#~ msgid "Browse your projects on Pavlovia"
+#~ msgstr ""
+
+#~ msgid "Pavlovia surveys"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Below are all of the surveys linked to your Pavlovia account - select the "
+#~ "one you want and press OK to add its ID. You can view and manage your "
+#~ "Pavlovia surveys "
+#~ msgstr ""
+
+#~ msgid "Add a text marker in the hdf5 file"
+#~ msgstr ""
 
 #~ msgid "Add multiple items"
 #~ msgstr ""
